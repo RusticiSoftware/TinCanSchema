@@ -38,7 +38,7 @@
   },
   "homepage": "https://github.com/RusticiSoftware/TinCanSchema",
   "devDependencies": {
-    "glob": "^4.4.0"
+    "glob": "^14.0.6"
   },
   "scripts": {
     "prepublish": "node npm/prepublish.js"
